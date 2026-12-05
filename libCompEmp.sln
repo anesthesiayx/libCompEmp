@@ -5,13 +5,13 @@ VisualStudioVersion = 17.14.37301.10
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEConsole", "CEConsole\CEConsole.csproj", "{F554A3C5-3967-4E62-A1E0-2AB88384B93B}"
+EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{7DB22916-7C2B-4AB4-9DA2-7E6E896CE953}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "libCompEmp.Tests", "libCompEmp.Tests\libCompEmp.Tests.csproj", "{5E867EAB-C7BE-4544-A748-2A2AD510548E}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "libCompEmp", "libCompEmp1\libCompEmp.csproj", "{01FC87CF-9CDD-4E06-97DD-E9254BE65AC6}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEConsole", "CEConsole\CEConsole.csproj", "{F554A3C5-3967-4E62-A1E0-2AB88384B93B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
